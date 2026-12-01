@@ -28,8 +28,19 @@ Remote / Belgrade, Serbia · aleksa.zdravkovic1996@gmail.com · [LinkedIn](https
 | **Messaging / Streaming** | RabbitMQ, Kafka, HLS                                                     |
 | **Cloud & DevOps**        | AWS, Docker, Terraform, CloudFormation, GitLab CI/CD, Caddy              |
 | **Observability**         | Prometheus, Grafana                                                      |
-| **AI & LLM**              | OpenAI, Claude, Ollama, Prompt Engineering, AI Workflows, MCP, LangChain |
+| **AI & LLM**              | OpenAI, Claude, Ollama, Prompt Engineering, AI Workflows, MCP, LangChain, LangGraph, RAG, Evals |
 | **AI-assisted dev**       | Claude Code, Cursor, agentic coding workflows                            |
+
+---
+
+## AI engineering projects
+
+Each of these is built to be measured, not just demoed: every project has its own benchmark and a results table.
+They all run on local models with no API spend, and switching to Claude or any OpenAI-compatible server is one setting.
+
+- **[rag-lab](https://github.com/aleksa898989/rag-lab)**: a retrieval lab built from scratch. BM25, dense and hybrid (RRF) search, plus cross-encoder and LLM re-ranking, benchmarked on BEIR and a synthetic arXiv set. It also measures how far a small LLM judge agrees with human labels.
+- **[agent-pipeline](https://github.com/aleksa898989/agent-pipeline)**: a LangGraph multi-agent pipeline that plans, researches in parallel and has a judge review the result. Its benchmark injects tool and model failures to compare a naive pipeline with a resilient one.
+- **[browser-agent](https://github.com/aleksa898989/browser-agent)**: a Playwright browser agent (goal → navigate → done), benchmarked on local websites, one of them with a prompt-injection trap. A network-level allowlist keeps it on approved sites even when the model gets fooled.
 
 ---
 
