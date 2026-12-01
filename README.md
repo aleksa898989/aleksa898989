@@ -33,19 +33,20 @@ Remote / Belgrade, Serbia · aleksa.zdravkovic1996@gmail.com · [LinkedIn](https
 
 ---
 
-## AI engineering projects
+## AI engineering projects (playground and learning)
 
-The first three are built to be measured, not just demoed: each has its own benchmark and a results table.
-They run on local models with no API spend, and switching to Claude or any OpenAI-compatible server is one setting.
+Side projects for learning, but built properly. The first three are measured, not just demoed: each has its own
+benchmark and a results table. All four run on local models with no API spend, and switching to Claude or any
+OpenAI-compatible server is one setting.
 
 - **[rag-lab](https://github.com/aleksa898989/rag-lab)**: a retrieval lab built from scratch. BM25, dense and hybrid (RRF) search, plus cross-encoder and LLM re-ranking, benchmarked on BEIR and a synthetic arXiv set. It also measures how far a small LLM judge agrees with human labels.
 - **[agent-pipeline](https://github.com/aleksa898989/agent-pipeline)**: a LangGraph multi-agent pipeline that plans, researches in parallel and has a judge review the result. Its benchmark injects tool and model failures to compare a naive pipeline with a resilient one.
 - **[browser-agent](https://github.com/aleksa898989/browser-agent)**: a Playwright browser agent (goal → navigate → done), benchmarked on local websites, one of them with a prompt-injection trap. A network-level allowlist keeps it on approved sites even when the model gets fooled.
-- **[langchain_rag](https://github.com/aleksa898989/langchain_rag)**: a compact document Q&A pipeline in LangChain (LCEL). It chunks your files, stores OpenAI embeddings in a FAISS index and answers only from what it retrieves, citing the source files. It's the simple starting point that rag-lab takes further.
+- **[langchain_rag](https://github.com/aleksa898989/langchain_rag)**: a compact, model-agnostic document Q&A pipeline in LangChain (LCEL). It chunks your files, stores their embeddings in a FAISS index and answers only from what it retrieves, citing the source files. It's the simple starting point that rag-lab takes further.
 
 ---
 
-## Projects worth checking out (wip :D) mostly playground
+## Projects worth checking out (wip :D) mostly playground and learning
 
 - [photo-vault](https://github.com/aleksa898989/photo-vault)
 - [hls-transcoder](https://github.com/aleksa898989/hls-transcoder)
